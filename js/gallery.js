@@ -11,6 +11,8 @@ const carousel = document.querySelector('.carousel-inner');
 const imageFolder = '../images';
 
 const images = [
+'2026-10-17.jpg', '2026-10-18.jpg', '2026-10-24.jpg',
+	'2026-10-25.jpg', '2026-10-31.jpg',
     '2026-06-21b.jpg', '2026-06-21.jpg', '2026-06-06.jpg',
     '2026-05-24b.jpg', '2026-05-24.jpg', '2026-05-23.jpg',
     '2026-04-29b.jpg', '2026-04-29.jpg', '2026-04-26b.jpg',
@@ -71,8 +73,13 @@ const images = [
     '2023-03-25b.jpg', '2023-03-25.jpg', '2023-03-04b.jpg',
     '2023-03-04.jpg', '2023-02-25c.jpg', '2023-02-25b.jpg',
     '2023-02-25.jpg', '2023-02-04c.jpg', '2023-02-04b.jpg',
-    '2023-02-04.jpg', '2023-01-28b.jpg', '2023-01-28.jpg'
+    '2023-02-04.jpg', '2023-01-28b.jpg', '2023-01-28.jpg',
+	
+	
 ];
+
+// Sort the images array in descending order (newest dates first)
+images.sort((a, b) => b.localeCompare(a));
 
 
 /* ============================================================
