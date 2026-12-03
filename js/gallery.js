@@ -11,6 +11,7 @@ const carousel = document.querySelector('.carousel-inner');
 const imageFolder = '../images';
 
 const images = [
+'2026-11-07.jpg', '2026-11-14.jpg', 
 '2026-10-17.jpg', '2026-10-18.jpg', '2026-10-24.jpg',
 	'2026-10-25.jpg', '2026-10-31.jpg',
     '2026-06-21b.jpg', '2026-06-21.jpg', '2026-06-06.jpg',
